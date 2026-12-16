@@ -1,0 +1,23 @@
+{
+  "frozen_at_et": "2026-12-16T00:17:34.935561-05:00",
+  "freeze_deadline_et": "2026-12-18T20:00:00-05:00",
+  "prediction_file": "C:\\GitHub_Projects\\CFB_Playoff_Upset_Predictor\\data\\processed\\cfp_predictions.csv",
+  "prediction_sha256": "f8fb151f498db7afba0357cc33f2c0b25fabfc28bbf0e4f128efcafd430e5ce6",
+  "feature_file": "C:\\GitHub_Projects\\CFB_Playoff_Upset_Predictor\\data\\processed\\cfp_features.csv",
+  "feature_sha256": "f7aaca37cc74216e1991a01136864ff5fd7463178874fb6519b2da2dee7d6285",
+  "model_file": "C:\\GitHub_Projects\\CFB_Playoff_Upset_Predictor\\models\\logistic_regression_final.pkl",
+  "model_sha256": "69b14e0222dd33af6f7facbc9cc06d7cf5306c819d9e95a0047f6c3887d2ea13",
+  "feature_columns": [
+    "prior_sp_rating_diff",
+    "prior_sp_offense_diff",
+    "prior_sp_defense_diff",
+    "roll_margin_avg_diff",
+    "roll_recent_margin_avg_diff",
+    "roll_win_pct_diff",
+    "roll_turnover_margin_avg_diff",
+    "roll_rest_days_diff",
+    "travel_log_diff",
+    "home_field",
+    "conference_game"
+  ]
+}

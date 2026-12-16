@@ -1,0 +1,5 @@
+game_key,kickoff_et,home_team,home_seed,away_team,away_seed,home_win_probability,away_win_probability,predicted_winner,upset_team_by_seed,upset_probability,model,feature_cutoff,frozen_at_et
+cfp_2026_01,2026-12-18T20:00:00-05:00,BYU,8,Indiana,9,0.528922,0.471078,BYU,Indiana,0.471078,logistic_regression,2026-12-17T23:59:59-05:00,2026-12-16T00:17:34.935561-05:00
+cfp_2026_02,2026-12-19T12:00:00-05:00,Tennessee,6,Iowa,11,0.573917,0.426083,Tennessee,Iowa,0.426083,logistic_regression,2026-12-17T23:59:59-05:00,2026-12-16T00:17:34.935561-05:00
+cfp_2026_03,2026-12-19T15:30:00-05:00,Texas,5,Boise State,12,0.794699,0.205301,Texas,Boise State,0.205301,logistic_regression,2026-12-17T23:59:59-05:00,2026-12-16T00:17:34.935561-05:00
+cfp_2026_04,2026-12-19T19:30:00-05:00,Miami,7,Texas Tech,10,0.66456,0.33544,Miami,Texas Tech,0.33544,logistic_regression,2026-12-17T23:59:59-05:00,2026-12-16T00:17:34.935561-05:00

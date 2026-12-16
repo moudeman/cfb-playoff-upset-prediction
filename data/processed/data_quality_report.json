@@ -1,0 +1,163 @@
+{
+  "generated_at_utc": "2026-12-16T05:33:44.539511+00:00",
+  "games": {
+    "files": {
+      "games_2021.json": {
+        "records": 887,
+        "parsed": 887
+      },
+      "games_2022.json": {
+        "records": 896,
+        "parsed": 896
+      },
+      "games_2023.json": {
+        "records": 910,
+        "parsed": 910
+      },
+      "games_2024.json": {
+        "records": 920,
+        "parsed": 920
+      },
+      "games_2025.json": {
+        "records": 934,
+        "parsed": 934
+      },
+      "games_2026.json": {
+        "records": 942,
+        "parsed": 942
+      }
+    },
+    "dropped_unparseable": 0
+  },
+  "team_game_stats": {
+    "files": {
+      "games_teams_2021.json": {
+        "records": 887,
+        "team_rows": 1774
+      },
+      "games_teams_2022.json": {
+        "records": 896,
+        "team_rows": 1792
+      },
+      "games_teams_2023.json": {
+        "records": 910,
+        "team_rows": 1820
+      },
+      "games_teams_2024.json": {
+        "records": 919,
+        "team_rows": 1838
+      },
+      "games_teams_2025.json": {
+        "records": 934,
+        "team_rows": 1868
+      },
+      "games_teams_2026.json": {
+        "records": 902,
+        "team_rows": 1804
+      }
+    },
+    "team_rows": 10896
+  },
+  "prior_season_metrics": {
+    "files": {
+      "ratings_sp_2021.json": 131,
+      "advanced_season_2021.json": 130,
+      "ppa_teams_2021.json": 130,
+      "ratings_sp_2022.json": 132,
+      "advanced_season_2022.json": 131,
+      "ppa_teams_2022.json": 131,
+      "ratings_sp_2023.json": 134,
+      "advanced_season_2023.json": 133,
+      "ppa_teams_2023.json": 133,
+      "ratings_sp_2024.json": 135,
+      "advanced_season_2024.json": 134,
+      "ppa_teams_2024.json": 134,
+      "ratings_sp_2025.json": 137,
+      "advanced_season_2025.json": 136,
+      "ppa_teams_2025.json": 136,
+      "ratings_sp_2026.json": 139,
+      "advanced_season_2026.json": 138,
+      "ppa_teams_2026.json": 138
+    }
+  },
+  "games_seen": 5489,
+  "games_written": 4719,
+  "skipped_not_completed": 41,
+  "skipped_missing_score": 0,
+  "skipped_not_fbs_vs_fbs": 729,
+  "missing_home_prior_sp": 811,
+  "missing_away_prior_sp": 820,
+  "missing_prior_sp_by_season": {
+    "2021": {
+      "home": 770,
+      "away": 770
+    },
+    "2022": {
+      "home": 5,
+      "away": 5
+    },
+    "2023": {
+      "home": 10,
+      "away": 13
+    },
+    "2024": {
+      "home": 5,
+      "away": 6
+    },
+    "2025": {
+      "home": 11,
+      "away": 13
+    },
+    "2026": {
+      "home": 10,
+      "away": 13
+    }
+  },
+  "missing_team_box_score_rows": 0,
+  "venues_loaded": 806,
+  "teams_with_home_venue": 138,
+  "leakage_rule": "Rolling features are snapshotted before the current game is added to team state. SP+, advanced stats, and PPA use season-1.",
+  "rows_by_season": {
+    "2021": 770,
+    "2022": 776,
+    "2023": 792,
+    "2024": 798,
+    "2025": 808,
+    "2026": 775
+  },
+  "home_win_rate_by_season": {
+    "2021": 0.5753246753246753,
+    "2022": 0.5773195876288659,
+    "2023": 0.5795454545454546,
+    "2024": 0.5839598997493735,
+    "2025": 0.5952970297029703,
+    "2026": 0.5974193548387097
+  },
+  "missing_rate_top_columns": {
+    "prior_sp_special_teams_diff": 0.3444,
+    "away_prior_sp_special_teams": 0.3371,
+    "home_prior_sp_special_teams": 0.3352,
+    "prior_sp_rating_diff": 0.182,
+    "prior_adv_def_points_per_opp_diff": 0.182,
+    "prior_adv_off_explosiveness_diff": 0.182,
+    "matchup_ppa_off_vs_def": 0.182,
+    "prior_ppa_def_passing_diff": 0.182,
+    "matchup_def_success_vs_off": 0.182,
+    "prior_sp_defense_diff": 0.182,
+    "prior_sp_offense_diff": 0.182,
+    "prior_ppa_offense_diff": 0.182,
+    "prior_ppa_defense_diff": 0.182,
+    "prior_ppa_off_rushing_diff": 0.182,
+    "prior_ppa_off_passing_diff": 0.182,
+    "prior_adv_off_rushing_success_diff": 0.182,
+    "prior_adv_off_passing_success_diff": 0.182,
+    "prior_adv_off_havoc_diff": 0.182,
+    "prior_adv_def_havoc_diff": 0.182,
+    "prior_adv_off_points_per_opp_diff": 0.182,
+    "prior_adv_def_success_rate_diff": 0.182,
+    "matchup_off_success_vs_def": 0.182,
+    "prior_adv_def_explosiveness_diff": 0.182,
+    "prior_adv_off_success_rate_diff": 0.182,
+    "prior_ppa_def_rushing_diff": 0.182
+  }
+}

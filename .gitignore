@@ -1,0 +1,19 @@
+# API keys
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Rebuilt by the scripts: raw API pulls and saved models
+data/raw/
+models/
+
+# Office and OS files
+~$*
+.DS_Store
+Thumbs.db

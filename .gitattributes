@@ -1,0 +1,4 @@
+# Keep the frozen predictions byte for byte. Git can change line endings,
+# and that would break the SHA-256 match in the freeze records.
+data/processed/cfp_predictions* -text
+data/processed/cfp_features.csv -text

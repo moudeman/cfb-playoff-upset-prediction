@@ -1,0 +1,16 @@
+{
+  "cutoff": "2026-12-17T23:59:59-05:00",
+  "completed_2026_games_used_for_rolling_stats": 902,
+  "resolved_team_names": {
+    "BYU": "BYU",
+    "Indiana": "Indiana",
+    "Tennessee": "Tennessee",
+    "Iowa": "Iowa",
+    "Texas": "Texas",
+    "Boise State": "Boise State",
+    "Miami (FL)": "Miami",
+    "Texas Tech": "Texas Tech"
+  },
+  "warnings": [],
+  "prior_metric_season": 2025
+}
